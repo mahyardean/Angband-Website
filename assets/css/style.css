@@ -278,10 +278,3 @@ strong{color:#fff;font-weight:600}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
-
-/* Members banner header: image carries the logo, shown unfiltered */
-.page-head.ph-banner{padding:var(--header-h) 0 48px}
-.page-head.ph-banner::before{display:none}
-.ph-banner picture{display:block;width:100%;margin-bottom:36px}
-.ph-banner-img{display:block;width:100%;height:auto;max-height:78vh;object-fit:cover;object-position:center;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}
-@media (max-width:760px){.page-head.ph-banner{padding-top:var(--header-h)}.ph-banner picture{margin-bottom:24px}}
