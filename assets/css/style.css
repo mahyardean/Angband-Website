@@ -282,3 +282,4 @@ strong{color:#fff;font-weight:600}
 .tagline .tl-part{display:block}
 .hero-inner .tagline{margin-bottom:30px}
 .page-head.ph-crowd .ph-bg{opacity:.62;filter:none;object-position:center 45%}.page-head.ph-crowd::before{background:linear-gradient(180deg,rgba(11,10,12,.45),rgba(11,10,12,.7) 70%,var(--bg))}
+.hero .hero-bg{object-position:center 40%}
