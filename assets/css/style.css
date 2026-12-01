@@ -278,3 +278,5 @@ strong{color:#fff;font-weight:600}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+
+.tagline .tl-part{display:inline-block}
