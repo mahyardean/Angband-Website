@@ -283,3 +283,7 @@ strong{color:#fff;font-weight:600}
 .hero-inner .tagline{margin-bottom:30px}
 .page-head.ph-crowd .ph-bg{opacity:.62;filter:none;object-position:center 45%}.page-head.ph-crowd::before{background:linear-gradient(180deg,rgba(11,10,12,.45),rgba(11,10,12,.7) 70%,var(--bg))}
 .hero .hero-bg{object-position:center 40%}
+.book-cover{float:right;width:220px;margin:6px 0 16px 28px}
+.book-cover img{width:100%;height:auto;display:block;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.book-cover figcaption{font-size:.8rem;color:var(--muted);margin-top:8px;text-align:center}
+@media (max-width:600px){.book-cover{float:none;width:200px;margin:8px auto 20px}}
