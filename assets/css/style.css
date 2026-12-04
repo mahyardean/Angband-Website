@@ -287,3 +287,6 @@ strong{color:#fff;font-weight:600}
 .book-cover img{width:100%;height:auto;display:block;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .book-cover figcaption{font-size:.8rem;color:var(--muted);margin-top:8px;text-align:center}
 @media (max-width:600px){.book-cover{float:none;width:200px;margin:8px auto 20px}}
+
+.bio-portrait{max-width:420px;margin:0 auto 40px}
+.bio-portrait img{width:100%;height:auto;display:block;box-shadow:0 10px 30px rgba(0,0,0,.5)}
