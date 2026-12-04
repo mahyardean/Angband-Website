@@ -290,3 +290,20 @@ strong{color:#fff;font-weight:600}
 
 .bio-portrait{max-width:420px;margin:0 auto 40px}
 .bio-portrait img{width:100%;height:auto;display:block;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+
+/* ---------- Interviews ---------- */
+.iv-group + .iv-group{margin-top:72px}
+.iv-group h2{margin:0 0 8px}
+.iv-list{list-style:none;margin:0;padding:0}
+.iv-item{padding:24px 0;border-bottom:1px solid var(--line)}
+.iv-title{margin:0 0 8px;font-size:clamp(1.08rem,3.6vw,1.3rem);line-height:1.4;overflow-wrap:anywhere}
+.iv-title a{color:#f1e9dc}
+.iv-title a:hover,.iv-title a:focus-visible{color:var(--accent-2)}
+.iv-ext{display:inline-block;margin-left:.4em;color:var(--accent);font-size:.85em}
+.iv-pub{margin:0;color:var(--muted);font-size:.95rem;letter-spacing:.03em}
+.iv-label{font:600 .72rem/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-right:6px}
+.iv-note{color:var(--muted)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+/* eight menu items: tighten the desktop menu on narrower screens */
+@media (min-width:961px) and (max-width:1200px){.nav-list{gap:2px}.nav-list a{padding:10px 7px;letter-spacing:.12em;font-size:.74rem}.nav-list a::after{left:7px;right:7px}}
+@media (max-width:960px){.nav-open .nav-list li:nth-child(8){transition-delay:.28s}}
